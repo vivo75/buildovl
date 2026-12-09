@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person" proxied="yes">
+		<email>web@inode64.com</email>
+		<name>Fco. Javier Félix</name>
+	</maintainer>
+	<maintainer type="project" proxied="proxy">
+		<email>proxy-maint@gentoo.org</email>
+		<name>Proxy Maintainers</name>
+	</maintainer>
+	<upstream>
+		<bugs-to>https://youtrack.jetbrains.com/issues/WI</bugs-to>
+	</upstream>
+	<use>
+		<flag name="30bits">Support on 30 bits color display.
+			(https://youtrack.jetbrains.com/issue/IDEA-241795/Not-working-on-30-bit-color-displays)
+		</flag>
+		<flag name="server">Support for server selfcontained.</flag>
+	</use>
+</pkgmetadata>
