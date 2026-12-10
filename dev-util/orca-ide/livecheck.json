@@ -1,6 +1,0 @@
-{
-  "archive_mode": "lockfile",
-  "nodejs": true,
-  "nodejs_package_manager": "pnpm",
-  "nodejs_path": ["", "mobile"]
-}
